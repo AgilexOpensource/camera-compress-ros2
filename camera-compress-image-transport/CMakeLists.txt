@@ -24,6 +24,10 @@ pkg_check_modules(GST REQUIRED IMPORTED_TARGET gstreamer-1.0 gstreamer-app-1.0)
 add_library(${PROJECT_NAME} SHARED
   src/camera_compress_publisher.cpp
   src/camera_compress_subscriber.cpp
+  src/depth_rvl_compress_publisher.cpp
+  src/depth_rvl_compress_subscriber.cpp
+  src/depth_png_compress_publisher.cpp
+  src/depth_png_compress_subscriber.cpp
   src/vaapi_publisher.cpp
   src/vaapi_subscriber.cpp
 )
