@@ -60,6 +60,8 @@ ros2 run camera_compress compress_camera2.py --ros-args \
 
 `src/vaapi_compress.cpp` 是独立节点，不走 `image_transport`。彩色图优先用 VA-API JPEG，失败再退回软件编码；对齐深度用 PNG。
 
+硬件编码需要 `gstreamer1.0-vaapi`（`sudo apt install gstreamer1.0-vaapi`）。它在 rosdep 里没有对应 key，缺失或驱动不支持时节点自动退回 libjpeg-turbo，所以不在 `package.xml` 里声明为运行依赖。
+
 ```bash
 ros2 run camera_compress vaapi_compress --ros-args -p topic_namespace:=camera/camera
 ```

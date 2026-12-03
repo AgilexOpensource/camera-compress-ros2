@@ -18,6 +18,8 @@ source install/setup.bash
 ros2 run image_transport list_transports
 ```
 
+`vaapi_compress` 的硬件编码还需要 `gstreamer1.0-vaapi`（`sudo apt install gstreamer1.0-vaapi`）。该 apt 包在 rosdep 里没有 key，且缺失时插件自动退回 libjpeg，因此不在 `package.xml` 里声明。
+
 列表中应出现：
 
 ```text

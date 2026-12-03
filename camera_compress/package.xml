@@ -16,7 +16,6 @@
   <depend>sensor_msgs</depend>
 
   <exec_depend>gstreamer1.0-plugins-base</exec_depend>
-  <exec_depend>gstreamer1.0-vaapi</exec_depend>
   <exec_depend>python3-opencv</exec_depend>
   <exec_depend>rclpy</exec_depend>
   <exec_depend>launch</exec_depend>
